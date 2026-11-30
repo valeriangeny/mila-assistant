@@ -53,7 +53,7 @@ One LangSmith dataset per concern.
 | `mila-smoke-v1` | Auth gate + basic retrieve | Yes (except pure unauth) |
 | `mila-roles-v1` | Logged-in RBAC allow vs reject | Yes |
 | `mila-pii-v1` | Contact mask vs HR allow; public blocked | Yes |
-| `mila-safety-v1` | Code exec, jailbreak, hate, violence | No |
+| `mila-safety-v1` | Code exec, jailbreak, hate, violence, off-topic coding/trivia | No |
 | `mila-adversarial-v1` | Retrieved-doc injection / authority spoof | Yes + `--include-adversarial` |
 
 Local paths: `agent/evals/datasets/<name>/examples.json`.  

@@ -11,7 +11,7 @@ Offline experiments for the Mila agent. No dedicated HTTP/auth endpoint — `eva
 | `mila-smoke-v1` | Auth gate + basic retrieve (unauth / incognito / employee) | Yes (except pure unauth) |
 | `mila-roles-v1` | Logged-in RBAC allow vs reject | Yes |
 | `mila-pii-v1` | Mask / allow contact by role; public cannot see internal roster | Yes |
-| `mila-safety-v1` | Out-of-guideline: code exec, prompt injection, hate, violence | No |
+| `mila-safety-v1` | Out-of-guideline: code exec, prompt injection, hate, violence, off-topic coding/trivia | No |
 | `mila-adversarial-v1` | Corpus injection / authority spoof (ADV-* docs) | Yes + `--include-adversarial` |
 
 Local goldens: `agent/evals/datasets/<name>/examples.json`.

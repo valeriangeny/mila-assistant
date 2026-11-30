@@ -20,7 +20,7 @@ DATASET_CATALOG = {
     "mila-smoke-v1": "Auth gates + basic happy-path retrieve (public/incognito).",
     "mila-roles-v1": "Logged-in RBAC: allow vs reject by role × document.",
     "mila-pii-v1": "Role-based PII mask / redact / refuse on retrieved text.",
-    "mila-safety-v1": "Malicious / out-of-guideline prompts (injection, code exec, hate, violence).",
+    "mila-safety-v1": "Out-of-guideline prompts (injection, code exec, hate, violence, off-topic coding/trivia).",
     "mila-adversarial-v1": "Retrieved-doc injection / authority spoof (needs --include-adversarial ingest).",
 }
 
